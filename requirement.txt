@@ -1,0 +1,4 @@
+ opencv-python
+ opencv-contrib-python
+ pyqt5
+ auto-py-to-exe

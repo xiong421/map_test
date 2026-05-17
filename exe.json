@@ -1,0 +1,77 @@
+{
+ "version": "auto-py-to-exe-configuration_v1",
+ "pyinstallerOptions": [
+  {
+   "optionDest": "noconfirm",
+   "value": true
+  },
+  {
+   "optionDest": "filenames",
+   "value": "D:/code/python/map_test/main.py"
+  },
+  {
+   "optionDest": "onefile",
+   "value": false
+  },
+  {
+   "optionDest": "console",
+   "value": false
+  },
+  {
+   "optionDest": "contents_directory",
+   "value": "."
+  },
+  {
+   "optionDest": "clean_build",
+   "value": true
+  },
+  {
+   "optionDest": "strip",
+   "value": false
+  },
+  {
+   "optionDest": "noupx",
+   "value": false
+  },
+  {
+   "optionDest": "disable_windowed_traceback",
+   "value": false
+  },
+  {
+   "optionDest": "uac_admin",
+   "value": false
+  },
+  {
+   "optionDest": "uac_uiaccess",
+   "value": false
+  },
+  {
+   "optionDest": "argv_emulation",
+   "value": false
+  },
+  {
+   "optionDest": "bootloader_ignore_signals",
+   "value": false
+  },
+  {
+   "optionDest": "datas",
+   "value": "D:/code/python/map_test/\u8d44\u6e90;\u8d44\u6e90/"
+  },
+  {
+   "optionDest": "datas",
+   "value": "D:/code/python/map_test/dxGame/dx_lib/x64/dxkm.sys;dxGame/dx_lib/x64/dxkm.sys"
+  },
+  {
+   "optionDest": "datas",
+   "value": "D:/code/python/map_test/dxGame/dx_lib/x64/dxpyd.cp38-win_amd64.pyd;dxGame/dx_lib/x64/dxpyd.cp38-win_amd64.pyd"
+  },
+  {
+   "optionDest": "datas",
+   "value": "D:/code/python/map_test/dxGame/dx_lib/x64/jpeg.dll;dxGame/dx_lib/x64/jpeg.dll"
+  }
+ ],
+ "nonPyinstallerOptions": {
+  "increaseRecursionLimit": true,
+  "manualArguments": ""
+ }
+}
